@@ -226,28 +226,50 @@
             </div>
         </section>
 
+
         <section class="section games-section reveal" id="games">
             <div class="section-kicker">05 / TAKE A BREAK</div>
+
             <div class="section-heading-row">
                 <h2>A little <span>playtime.</span></h2>
-                <p class="section-lead">Three small games. Pick one and challenge yourself.</p>
+                <p class="section-lead">
+                    Three small games. Pick one and challenge yourself.
+                </p>
             </div>
-            <div class="game-tabs"><button class="game-tab active" data-game="ttt">Tic Tac Toe</button><button class="game-tab" data-game="flappy">
-    Flappy Bird
-</button><button class="game-tab" data-game="memory">Memory Match</button></div>
+
+            <div class="game-tabs">
+                <button class="game-tab active" data-game="ttt">Tic Tac Toe</button>
+                <button class="game-tab" data-game="flappy">Flappy Bird</button>
+                <button class="game-tab" data-game="memory">Memory Match</button>
+            </div>
+
+            <!-- GAME 01: TIC TAC TOE -->
             <div class="game-panel glass-card" id="game-ttt">
                 <div class="game-heading">
-                    <div><small>GAME 01</small>
+                    <div>
+                        <small>GAME 01</small>
                         <h3>Tic Tac Toe</h3>
-                    </div><button class="mini-btn" id="tttReset">Reset ↻</button></div>
+                    </div>
+                    <button class="mini-btn" id="tttReset">Reset ↻</button>
+                </div>
+
                 <p class="game-status" id="tttStatus">Your turn — you're X.</p>
-                <div class="ttt-board" id="tttBoard"><button data-cell="0"></button><button data-cell="1"></button><button data-cell="2"></button><button data-cell="3"></button><button data-cell="4"></button><button data-cell="5"></button><button data-cell="6"></button><button data-cell="7"></button>
+
+                <div class="ttt-board" id="tttBoard">
+                    <button data-cell="0"></button>
+                    <button data-cell="1"></button>
+                    <button data-cell="2"></button>
+                    <button data-cell="3"></button>
+                    <button data-cell="4"></button>
+                    <button data-cell="5"></button>
+                    <button data-cell="6"></button>
+                    <button data-cell="7"></button>
                     <button data-cell="8"></button>
                 </div>
             </div>
 
+            <!-- GAME 02: FLAPPY BIRD -->
             <div class="game-panel glass-card hidden" id="game-flappy">
-
                 <div class="game-heading">
                     <div>
                         <small>GAME 02</small>
@@ -265,16 +287,35 @@
 
                 <div class="flappy-wrapper">
                     <canvas id="flappyCanvas" width="360" height="520" aria-label="Flappy Bird game. Press space or tap to fly.">
-        </canvas>
+            </canvas>
                 </div>
 
                 <div class="flappy-controls">
                     <span>SPACE / CLICK / TAP TO FLY</span>
-                    <button class="mini-btn" id="flappyReset">
-            Restart ↻
-        </button>
+                    <button class="mini-btn" id="flappyReset">Restart ↻</button>
+                </div>
+            </div>
+
+            <!-- GAME 03: MEMORY MATCH -->
+            <div class="game-panel glass-card hidden" id="game-memory">
+                <div class="game-heading">
+                    <div>
+                        <small>GAME 03</small>
+                        <h3>Memory Match</h3>
+                    </div>
+
+                    <button class="mini-btn" id="memoryReset">Reset ↻</button>
                 </div>
 
+                <p class="game-status" id="memoryStatus">
+                    Find all matching pairs.
+                </p>
+
+                <div class="score">
+                    Moves: <b id="memoryMoves">0</b>
+                </div>
+
+                <div class="memory-board" id="memoryBoard"></div>
             </div>
 
         </section>
