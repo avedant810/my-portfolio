@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vedant Agrawal | Resume</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            background: #080914;
+            color: white;
+            min-height: 100vh;
+        }
+        
+        header {
+            padding: 18px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #292a3d;
+        }
+        
+        h2 {
+            font-size: 20px;
+        }
+        
+        .download {
+            background: #8b5cf6;
+            color: white;
+            text-decoration: none;
+            padding: 12px 20px;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+        
+        .viewer {
+            width: 90%;
+            max-width: 1000px;
+            height: calc(100vh - 100px);
+            margin: 20px auto;
+        }
+        
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+            border-radius: 10px;
+            background: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>Vedant Agrawal | Resume</h2>
+
+        <a class="download" href="assets/resume.pdf" download="Vedant-Agrawal-Resume.pdf">
+            ↓ Download Resume
+        </a>
+    </header>
+
+    <div class="viewer">
+        <iframe src="assets/resume.pdf" title="Vedant Agrawal Resume">
+        </iframe>
+    </div>
+
+</body>
+
+</html>

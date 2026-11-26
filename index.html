@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#080914" />
+    <meta name="description" content="Vedant Agrawal — AI/ML Engineer and Software Developer. Explore projects, skills and contact details." />
+    <title>Vedant Agrawal | AI/ML Engineer &amp; Software Developer</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="cursor-glow" aria-hidden="true"></div>
+    <canvas id="particles" aria-hidden="true"></canvas>
+    <div class="grid-bg" aria-hidden="true"></div>
+    <header class="site-header">
+        <a class="brand" href="#home" aria-label="Vedant Agrawal home"><span>V</span>A<span class="brand-dot">.</span></a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false"><i></i><i></i><i></i></button>
+        <nav id="nav">
+            <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#achievements">Achievements</a><a href="#games">Mini-games</a><a href="#contact" class="nav-cta">Let's connect <span>↗</span></a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero section" id="home">
+            <div class="hero-copy">
+                <div class="eyebrow"><span class="status-dot"></span> OPEN TO INTERNSHIPS &amp; ENTRY-LEVEL OPPORTUNITIES</div>
+                <p class="intro-line">Hello, I'm</p>
+                <h1 class="hero-name">Vedant<br><span>Agrawal</span><b class="name-period">.</b></h1>
+                <div class="role-line"><span id="typedRole"></span><span class="typing-caret">|</span></div>
+                <p class="hero-desc">Building intelligent solutions. Developing the future. I enjoy turning ideas into useful, thoughtfully designed digital experiences.</p>
+                <div class="hero-actions">
+                    <a class="btn btn-primary" href="#contact">Hire Me <span>↗</span></a>
+                    <a class="btn btn-secondary" href="#projects">Explore Projects <span>↓</span></a>
+                    <a class="btn btn-secondary" href="resume.html">
+   Resume <span>↗</span>
+</a>
+                </div>
+                <div class="social-row">
+                    <a href="https://github.com/avedant810" target="_blank" rel="noreferrer">GitHub ↗</a>
+                    <a href="https://www.linkedin.com/in/vedant-agrawal-87b970253" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+                    <a href="https://leetcode.com/u/vedant_agrawal810/" target="_blank" rel="noreferrer">LeetCode ↗</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+                <div class="profile-frame tilt-card">
+                    <div class="profile-top"><span>PROFILE / 2026</span><span class="live-dot"></span></div>
+                    <div class="profile-photo-wrap">
+                        <img src="assets/profile.jpeg" alt="Vedant Agrawal" class="profile-photo" onerror="this.style.display='none';document.querySelector('.photo-placeholder').style.display='grid';">
+                        <div class="photo-placeholder"><span>VA</span><small>Add your photo<br>to assets/profile.jpeg</small></div>
+                    </div>
+                    <div class="profile-bottom">
+                        <div><strong>Vedant Agrawal</strong><small>AI/ML · Software Development</small></div><span class="card-arrow">↗</span></div>
+                </div>
+                <div class="float-chip chip-code"><span>⌘</span> Clean code</div>
+                <div class="float-chip chip-ai"><span>✳</span> AI / ML</div>
+                <div class="float-chip chip-build">✦ Building ideas</div>
+                <div class="visual-glow"></div>
+            </div>
+            <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+        </section>
+
+        <section class="section about-section reveal" id="about">
+            <div class="section-kicker">01 / ABOUT ME</div>
+            <div class="section-heading-row">
+                <h2>Curious mind.<br><span>Builder's mindset.</span></h2>
+                <p class="section-lead">I’m a Computer Science student specializing in Artificial Intelligence &amp; Machine Learning, with a growing focus on software development and practical problem-solving.</p>
+            </div>
+            <div class="about-grid">
+                <article class="about-card glass-card">
+                    <div class="card-icon">✳</div>
+                    <h3>What I enjoy</h3>
+                    <p>Building useful applications, exploring intelligent systems, and learning how software works from interface to backend.</p>
+                </article>
+                <article class="about-card glass-card">
+                    <div class="card-icon">⌘</div>
+                    <h3>How I work</h3>
+                    <p>I value clear interfaces, structured thinking, continuous learning and collaboration to turn concepts into working projects.</p>
+                </article>
+                <article class="about-card glass-card education-card">
+                    <div class="card-icon">◎</div>
+                    <h3>Education</h3>
+                    <p><strong>B.Tech — Computer Science &amp; Engineering (AI &amp; ML)</strong><br>Oriental Institute of Science and Technology (OIST), Bhopal</p>
+                    <div class="education-meta"><span>Expected 2027</span><span>CGPA <b>8.29</b></span></div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section reveal" id="skills">
+            <div class="section-kicker">02 / TOOLKIT</div>
+            <div class="section-heading-row">
+                <h2>Skills &amp; <span>technologies.</span></h2>
+                <p class="section-lead">The tools and foundations I use to learn, build and improve.</p>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-group glass-card">
+                    <h3><span>01</span> Programming</h3>
+                    <div class="skill-tags"><span>Java</span><span>Python</span></div>
+                </div>
+                <div class="skill-group glass-card">
+                    <h3><span>02</span> Web</h3>
+                    <div class="skill-tags"><span>HTML</span><span>CSS</span></div>
+                </div>
+                <div class="skill-group glass-card">
+                    <h3><span>03</span> Core CS</h3>
+                    <div class="skill-tags"><span>DSA</span><span>OOP</span><span>DBMS</span><span>Operating Systems</span></div>
+                </div>
+                <div class="skill-group glass-card">
+                    <h3><span>04</span> AI &amp; Data</h3>
+                    <div class="skill-tags"><span>AI / ML</span><span>Machine Learning</span><span>MySQL</span></div>
+                </div>
+                <div class="skill-group glass-card">
+                    <h3><span>05</span> Tools</h3>
+                    <div class="skill-tags"><span>Git</span><span>GitHub</span></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section projects-section reveal" id="projects">
+            <div class="section-kicker">03 / SELECTED WORK</div>
+            <div class="section-heading-row">
+                <h2>Things I've <span>built.</span></h2>
+                <p class="section-lead">A selection of academic and personal projects, from intelligent systems to user-focused web experiences.</p>
+            </div>
+            <div class="projects-grid">
+                <article class="project-card project-featured glass-card">
+                    <div class="project-visual visual-snap">
+                        <div class="visual-label">01 / AI SYSTEM</div>
+                        <div class="scan-ring"></div>
+                        <div class="scan-face">◎</div>
+                        <div class="scan-lines"></div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-type">MAJOR PROJECT · AI ATTENDANCE</div>
+                        <h3>SnapClass</h3>
+                        <p>An AI-powered attendance platform combining face recognition, voice recognition and dynamic QR-based attendance workflows, with separate teacher and student experiences.</p>
+                        <div class="project-stack"><span>Python</span><span>Streamlit</span><span>Supabase</span><span>Face Recognition</span><span>QR</span></div>
+                        <div class="project-links"><a href="https://snapclass-quick-attendance.streamlit.app/" target="_blank" rel="noreferrer">Live demo ↗</a><a href="https://github.com/avedant810/snapclass" target="_blank" rel="noreferrer">GitHub ↗</a></div>
+                    </div>
+                </article>
+                <article class="project-card glass-card">
+                    <div class="project-visual visual-crop">
+                        <div class="visual-label">02 / MACHINE LEARNING</div>
+                        <div class="crop-orbit">✳</div>
+                        <div class="crop-leaf">⌁</div>
+                        <div class="crop-data">N · P · K<br>pH · RAIN</div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-type">MAJOR PROJECT · FRONTEND CONTRIBUTION</div>
+                        <h3>Crop Recommendation System</h3>
+                        <p>A web interface for a machine-learning-based crop recommendation system. My contribution focused on the frontend and user interface.</p>
+                        <div class="project-stack"><span>Frontend</span><span>UI</span><span>Machine Learning</span></div>
+                        <div class="project-links"><a href="https://crop-recommendation-system-lac.vercel.app/" target="_blank" rel="noreferrer">Live demo ↗</a><a href="https://github.com/shivamsrc/crop-recommendation-system" target="_blank" rel="noreferrer">GitHub ↗</a></div>
+                    </div>
+                </article>
+                <article class="project-card glass-card">
+                    <div class="project-visual visual-hardware">
+                        <div class="visual-label">03 / WEB DEVELOPMENT</div>
+                        <div class="hardware-shape">▱</div>
+                        <div class="hardware-caption">SHARAD<br><b>HARDWARE</b></div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-type">MINOR PROJECT · E-COMMERCE EXPERIENCE</div>
+                        <h3>Sharad Hardware Store</h3>
+                        <p>A responsive bilingual hardware-store website with product catalogue, search, category filters and WhatsApp enquiries.</p>
+                        <div class="project-stack"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Vercel</span></div>
+                        <div class="project-links"><a href="https://sharad-hardware-store.vercel.app/" target="_blank" rel="noreferrer">Live demo ↗</a><a href="https://github.com/avedant810/sharad-hardware-store" target="_blank" rel="noreferrer">GitHub ↗</a></div>
+                    </div>
+                </article>
+                <article class="project-card glass-card">
+                    <div class="project-visual visual-rag">
+                        <div class="visual-label">04 / GENERATIVE AI</div>
+                        <div class="doc-icon">▤</div>
+                        <div class="rag-nodes"><i></i><i></i><i></i><i></i></div>
+                        <div class="rag-label">PDF → RAG → QUIZ</div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-type">MINOR PROJECT · RAG APPLICATION</div>
+                        <h3>RAG-Based PDF Quiz Generator</h3>
+                        <p>Upload a PDF, extract and chunk its text, retrieve relevant context with vector search, and generate multiple-choice questions using Gemini.</p>
+                        <div class="project-stack"><span>Python</span><span>Streamlit</span><span>Gemini API</span><span>ChromaDB</span><span>RAG</span></div>
+                        <div class="project-links"><a href="https://rag-based-pdf-quiz-generator-bvkk7l7kxuplgzxm7xpev2.streamlit.app/" target="_blank" rel="noreferrer">Live demo ↗</a><a href="https://github.com/avedant810/rag-based-pdf-quiz-generator" target="_blank" rel="noreferrer">GitHub ↗</a></div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section reveal" id="achievements">
+            <div class="section-kicker">04 / MILESTONES</div>
+            <div class="section-heading-row">
+                <h2>Learning in <span>motion.</span></h2>
+                <p class="section-lead">Certifications, research and consistent effort that shape my technical journey.</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item"><span class="timeline-mark"></span>
+                    <div><small>CERTIFICATION · CISCO NETWORKING ACADEMY</small>
+                        <h3>Introduction to Internet of Things (IoT)</h3>
+                        <p>Completed the Introduction to Internet of Things certification.</p>
+                    </div>
+                </div>
+                <div class="timeline-item"><span class="timeline-mark"></span>
+                    <div><small>RESEARCH PUBLICATION · IRJET</small>
+                        <h3>Crop Recommendation System Using Machine Learning</h3>
+                        <p>Published research paper in the International Research Journal of Engineering and Technology (IRJET).</p>
+                    </div>
+                </div>
+                <div class="timeline-item"><span class="timeline-mark"></span>
+                    <div><small>PROBLEM SOLVING · LEETCODE</small>
+                        <h3>Data Structures &amp; Algorithms</h3>
+                        <p>Actively practicing DSA problems and strengthening problem-solving fundamentals.</p>
+                    </div>
+                </div>
+                <div class="timeline-item"><span class="timeline-mark"></span>
+                    <div><small>TRAINING · 6 MONTHS</small>
+                        <h3>Core Java Training Program</h3>
+                        <p>Completed a six-month Core Java training program.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section games-section reveal" id="games">
+            <div class="section-kicker">05 / TAKE A BREAK</div>
+            <div class="section-heading-row">
+                <h2>A little <span>playtime.</span></h2>
+                <p class="section-lead">Three small games. Pick one and challenge yourself.</p>
+            </div>
+            <div class="game-tabs"><button class="game-tab active" data-game="ttt">Tic Tac Toe</button><button class="game-tab" data-game="flappy">
+    Flappy Bird
+</button><button class="game-tab" data-game="memory">Memory Match</button></div>
+            <div class="game-panel glass-card" id="game-ttt">
+                <div class="game-heading">
+                    <div><small>GAME 01</small>
+                        <h3>Tic Tac Toe</h3>
+                    </div><button class="mini-btn" id="tttReset">Reset ↻</button></div>
+                <p class="game-status" id="tttStatus">Your turn — you're X.</p>
+                <div class="ttt-board" id="tttBoard"><button data-cell="0"></button><button data-cell="1"></button><button data-cell="2"></button><button data-cell="3"></button><button data-cell="4"></button><button data-cell="5"></button><button data-cell="6"></button><button data-cell="7"></button>
+                    <button data-cell="8"></button>
+                </div>
+            </div>
+
+            <div class="game-panel glass-card hidden" id="game-flappy">
+
+                <div class="game-heading">
+                    <div>
+                        <small>GAME 02</small>
+                        <h3>Flappy Bird</h3>
+                    </div>
+
+                    <div class="score">
+                        Score <b id="flappyScore">0</b> — Best <b id="flappyBest">0</b>
+                    </div>
+                </div>
+
+                <p class="game-status" id="flappyStatus">
+                    Press SPACE or tap to start flying!
+                </p>
+
+                <div class="flappy-wrapper">
+                    <canvas id="flappyCanvas" width="360" height="520" aria-label="Flappy Bird game. Press space or tap to fly.">
+        </canvas>
+                </div>
+
+                <div class="flappy-controls">
+                    <span>SPACE / CLICK / TAP TO FLY</span>
+                    <button class="mini-btn" id="flappyReset">
+            Restart ↻
+        </button>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="section contact-section reveal" id="contact">
+            <div class="section-kicker">06 / GET IN TOUCH</div>
+            <div class="contact-wrap">
+                <div class="contact-copy">
+                    <h2>Have an idea?<br><span>Let's build it.</span></h2>
+                    <p>I'm open to internships, entry-level opportunities and meaningful collaborations. If you think we could work together, I'd love to hear from you.</p>
+                    <a class="contact-detail" href="mailto:vedanta810@gmail.com"><span>EMAIL</span>vedanta810@gmail.com ↗</a>
+                    <a class="contact-detail" href="tel:+918817792450"><span>PHONE</span>+91 88177 92450 ↗</a>
+                    <div class="contact-social"><a href="https://www.linkedin.com/in/vedant-agrawal-87b970253" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://github.com/avedant810" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://leetcode.com/u/vedant_agrawal810/"
+                            target="_blank" rel="noreferrer">LeetCode ↗</a></div>
+                </div>
+                <form class="contact-form glass-card" id="contactForm">
+                    <h3>Send a message</h3>
+                    <p>This form opens your email app with the message ready to send.</p><label>Your name<input name="name" required placeholder="Your name"></label><label>Email address<input name="email" type="email" required placeholder="you@example.com"></label><label>Message<textarea name="message" rows="4" required placeholder="Tell me about your opportunity or idea..."></textarea></label>
+                    <button class="btn btn-primary" type="submit">Prepare email <span>↗</span></button>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer><a class="brand" href="#home"><span>V</span>A<span class="brand-dot">.</span></a>
+        <p>Designed &amp; built by Vedant Agrawal · <span id="year"></span></p><a href="#home">Back to top ↑</a></footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
